@@ -1,16 +1,15 @@
 # Editing the AI Starter Kit website
 
-Every word on the site is in a file in this repository. You change a file on github.com, check your change on a preview link, and merge it. The change is live within minutes, and automatic checks stop a broken page from publishing. Nothing to install.
+Every word on the site is in a file in this repository. You change a file on github.com and commit it, and the development site, dev.ai-starterkit.org, shows your change within minutes. Automatic checks stop a broken page from publishing. Nothing to install.
 
 ## Make a change
 
 1. **Open the file** on github.com (the table below says which) and select the pencil icon.
-2. **Edit and propose.** Change the text, then select "Commit changes…", choose "Create a new branch" and "Propose changes". GitHub opens a pull request.
-3. **Checks run.** Within a few minutes a comment on the pull request gives the preview link. If a check fails, its message names the file and the problem; fix it in the same pull request.
-4. **Look at the preview.** Open the link and check every page you changed, on a laptop and a phone. For a second opinion, ask a colleague to comment on the pull request.
-5. **Merge.** Once the checks pass, select "Merge". The site updates within minutes and the preview is removed.
+2. **Edit and commit.** Change the text, then select "Commit changes…", leave "Commit directly to the main branch" selected and select "Commit changes".
+3. **Wait a few minutes.** The Actions tab shows the update running. A green tick means it is on the site; a red cross means a check failed, nothing was published and the site still shows the last good version. Open the failed run to see which file and what to fix, then fix it the same way.
+4. **Look at it** on dev.ai-starterkit.org: every page you changed, on a laptop and a phone.
 
-To undo a merged change, open its pull request and select "Revert"; that opens a new pull request to check and merge as usual. For a bigger change (a new section, a restructured page), you can ask a coding agent such as Claude Code or Codex; it follows `AGENTS.md` and opens a pull request for you to review.
+To undo a change, open it under "Commits" and select "Revert". For a bigger change (a new section, a restructured page), choose "Create a new branch" and "Propose changes" in step 2 instead, ask a colleague to look at the pull request, and merge it once the checks pass. You can also ask a coding agent such as Claude Code or Codex; it follows `AGENTS.md` and opens a pull request for you to review.
 
 ## Where things are
 
@@ -36,11 +35,11 @@ The part between the two `---` lines at the top of a file is a list of named fie
 - **Formatting in text:** `**bold**`, `*italics*` and `[link text](policy)` work in any text field. Longer text uses `|-` and continues on indented lines below; leave a blank line between paragraphs.
 - **Quotes:** if a value contains a colon followed by a space, or starts with a quote mark, a number, `[`, `{`, `*` or `-`, wrap the whole value in double quotes. The checks tell you if one is needed.
 - **Hiding keeps the text.** `show: false` takes a section, card or entry off the site without deleting it. Remove the line, or set it to `true`, to show it again.
-- **Everything here is public.** The files, the pull requests and their comments, the preview links and the website can all be seen by anyone. Keep internal notes and open questions in email or AXIM's own channels.
+- **Everything here is public.** The files, the pull requests and their comments and the website can all be seen by anyone. Keep internal notes and open questions in email or AXIM's own channels.
 
 ### The password screen
 
-Until launch, a password screen sits in front of every page, including previews. It keeps casual visitors and search engines out; it is not real security, since this repository and its files are public. The words are under `password_gate` in `_data/site.yml`. To remove the screen, delete that whole block. To change the password, ask a maintainer: the file holds only a fingerprint of it (`printf '%s' 'new password' | sha256sum`, in lower case), never the password itself.
+Until launch, a password screen sits in front of every page. It keeps casual visitors and search engines out; it is not real security, since this repository and its files are public. The words are under `password_gate` in `_data/site.yml`. To remove the screen, delete that whole block. To change the password, ask a maintainer: the file holds only a fingerprint of it (`printf '%s' 'new password' | sha256sum`, in lower case), never the password itself.
 
 ### A resource card
 
@@ -105,4 +104,4 @@ Plain executive prose, sentence case, warm but professional. No em dashes. Avoid
 
 ## Asking for a second look
 
-No approval is needed to publish, so for a large or sensitive change, ask a colleague to open the preview link and comment on the pull request before you merge. They look at every page the change touches at desktop and phone width and check that it reads well and the links work.
+No approval is needed to publish, so for a large or sensitive change, open a pull request and ask a colleague to comment on it before you merge. They look at every page the change touches at desktop and phone width and check that it reads well and the links work.

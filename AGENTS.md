@@ -4,15 +4,15 @@ Operating instructions for any AI coding agent working in this repository, inclu
 
 ## What this project is
 
-The public website for the AI Starter Kit (ai-starterkit.org), owned by Axim Collaborative. The audience is higher education leaders and funders, so the bar is executive-grade polish and clarity.
+The development repository for the AI Starter Kit website, owned by Axim Collaborative. It publishes to dev.ai-starterkit.org. Until launch, ai-starterkit.org shows a placeholder from `ai-starterkit/website`; at launch, ai-starterkit.org switches to this repository. The audience is higher education leaders and funders, so the bar is executive-grade polish and clarity.
 
 ## Architecture in one paragraph
 
-A Jekyll 4 site, built by GitHub Actions and served by GitHub Pages from the `gh-pages` branch. Words live in content files: `_pages/<id>.md` (front matter holding an ordered list of `sections`), `_resources/`, `_library/`, `_case_studies/` and `_data/`. Each section `type` has a template in `_includes/sections/<type>.html`; `_layouts/` holds the page shell. `_plugins/starterkit.rb` is the only custom code: it gives each page its ID (the file name), adds the `sk_*` Liquid filters that render Markdown and resolve links (a page ID, a web address, an email address or blank), and checks every content file against `_schema.yml` before the build. Styles and scripts in `assets/` are plain CSS and JavaScript with no build step. Keep it that way: do not add a framework, a bundler, a Node toolchain or a new gem without a clear reason agreed with the maintainers.
+A Jekyll 4 site, built by GitHub Actions and deployed straight to GitHub Pages on every change to `main`. Words live in content files: `_pages/<id>.md` (front matter holding an ordered list of `sections`), `_resources/`, `_library/`, `_case_studies/` and `_data/`. Each section `type` has a template in `_includes/sections/<type>.html`; `_layouts/` holds the page shell. `_plugins/starterkit.rb` is the only custom code: it gives each page its ID (the file name), adds the `sk_*` Liquid filters that render Markdown and resolve links (a page ID, a web address, an email address or blank), and checks every content file against `_schema.yml` before the build. Styles and scripts in `assets/` are plain CSS and JavaScript with no build step. Keep it that way: do not add a framework, a bundler, a Node toolchain or a new gem without a clear reason agreed with the maintainers.
 
 ## Rules
 
-- **Never push to `main`.** Every change reaches the site through a pull request, and merging to `main` publishes. People may merge their own changes; a change made by an agent is merged only after the person who asked for it has looked at the preview and said to.
+- **Never push to `main`.** People may commit small content changes straight to `main`; an agent's change always goes through a pull request, and merging to `main` publishes. A change made by an agent is merged only after the person who asked for it has looked at it and said to.
 - **Content goes in content files.** Change words in `_pages/`, `_resources/`, `_library/`, `_case_studies/` or `_data/`, never in templates. A file name is an ID: do not rename one unless asked, and update every reference in the same pull request.
 - **Templates and schema change together.** A new field or section type needs its template, an entry in `_schema.yml`, and a line in the section table in `CONTRIBUTING.md`. Do not loosen `_schema.yml` to get a build past a content mistake; fix the content.
 - **The DEC use cases in `_use_cases/` and `_includes/dec-collection.html` are reproduced as published.** Do not edit their text.
@@ -34,8 +34,8 @@ A Jekyll 4 site, built by GitHub Actions and served by GitHub Pages from the `gh
    The build stops with a list of problems, each naming its file, if any content is wrong. Fix the cause.
 4. **Look at it:** `bundle exec jekyll serve` serves the site at http://localhost:4000. Check every changed page at desktop and phone widths with no console errors.
 5. **Commit** with a message that says what changed on the site and why, in plain language a non-developer can follow.
-6. **Open a pull request** into `main`. List the pages affected. The preview link appears as a comment within a few minutes; add it to the description.
-7. **Wait for the go-ahead.** Merge only after the person who asked for the change has looked at the preview and said to.
+6. **Open a pull request** into `main`. List the pages affected and what changed on each.
+7. **Wait for the go-ahead.** Merge only after the person who asked for the change has looked at it and said to. Once merged, it shows on dev.ai-starterkit.org within minutes.
 
 If a merged change needs undoing, open a pull request that reverts it (`git revert -m 1 <merge-sha>`) and ask for the go-ahead as usual.
 
@@ -50,4 +50,4 @@ If a merged change needs undoing, open a pull request that reverts it (`git reve
 
 1. `bundle exec jekyll build` and the HTMLProofer command succeed.
 2. You have looked at the changed pages in a browser at desktop and phone widths with no console errors.
-3. A pull request is open with the affected pages and the preview link in its description.
+3. A pull request is open with the affected pages in its description.

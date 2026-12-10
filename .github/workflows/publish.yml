@@ -1,9 +1,11 @@
-# Publishes the site when a change is merged into main.
+# Publishes the development site, dev.ai-starterkit.org, on every change to main.
 #
-# The built site goes to the gh-pages branch. In the repository's Settings > Pages, set the source
-# to "Deploy from a branch", branch gh-pages, folder / (root). Pull request previews live in the
-# same branch under pr-preview/ (see preview.yml), so publishing leaves that folder alone, and it
-# keeps the CNAME file GitHub writes when the custom domain is set.
+# Each run builds the whole site and replaces the previous version, so nothing piles up: there is
+# no gh-pages branch and there are no preview folders. If the build or the checks fail, nothing is
+# published and the last good version stays up.
+#
+# In the repository's Settings > Pages, set the source to "GitHub Actions" and the custom domain
+# to dev.ai-starterkit.org.
 name: Publish
 
 on:
@@ -12,21 +14,21 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-  pages: read
+  contents: read
+  pages: write
+  id-token: write
 
 concurrency:
   group: publish
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
+    name: Build and check
     runs-on: ubuntu-latest
-    # Only the AXIM repository publishes; copies elsewhere (forks, the L&A build repository) do not.
     if: github.repository_owner == 'ai-starterkit'
     env:
       JEKYLL_ENV: production
-      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
 
@@ -34,27 +36,28 @@ jobs:
         with:
           bundler-cache: true
 
-      # "" on the custom domain (ai-starterkit.org); "/<repository>" while the site is still served
-      # from ai-starterkit.github.io/<repository>/ before launch.
+      # "" on the custom domain; "/<repository>" while the site is still at ai-starterkit.github.io.
       - name: Work out the site's base address
-        id: base
-        run: |
-          url=$(gh api "repos/${{ github.repository }}/pages" --jq .html_url 2>/dev/null || echo "")
-          base=$(printf '%s' "$url" | sed -E 's#^https?://[^/]+##; s#/$##')
-          echo "Pages address: ${url:-not set yet}; base path: '${base}'"
-          echo "path=${base}" >> "$GITHUB_OUTPUT"
+        id: pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
-      - name: Build the site
-        run: |
-          bundle exec jekyll build --strict_front_matter --baseurl "${{ steps.base.outputs.path }}"
-          touch _site/.nojekyll
+      - name: Build the site (stops on any content problem)
+        run: bundle exec jekyll build --strict_front_matter --config _config.yml,_config.dev.yml --baseurl "${{ steps.pages.outputs.base_path }}"
 
-      - name: Publish to gh-pages
-        uses: JamesIves/github-pages-deploy-action@d92aa235d04922e8f08b40ce78cc5442fcfbfa2f # v4.8.0
+      - name: Check internal links, images and alt text
+        run: bundle exec htmlproofer _site --disable-external --no-enforce-https
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          folder: _site
-          branch: gh-pages
-          clean-exclude: |
-            pr-preview/
-            CNAME
-          force: false
+          path: _site
+
+  deploy:
+    name: Publish to dev.ai-starterkit.org
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

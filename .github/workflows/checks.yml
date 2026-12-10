@@ -1,5 +1,5 @@
-# Checks every pull request before it can be merged. Make "Build and check" a required status
-# check in the ruleset on main, so nothing reaches the live site until it passes.
+# Checks every pull request before it is merged. Changes made straight on main are checked by
+# publish.yml, which publishes nothing unless the same checks pass.
 #
 #   1. Jekyll build, which first runs the content check (_plugins/starterkit.rb against _schema.yml):
 #      missing or unknown fields, links that point nowhere, cards placed in sections that don't exist.
@@ -8,8 +8,6 @@ name: Checks
 
 on:
   pull_request:
-  push:
-    branches: [main]
   workflow_dispatch: {}
 
 permissions:

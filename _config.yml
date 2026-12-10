@@ -2,7 +2,7 @@
 
 title: AI Starter Kit
 url: https://ai-starterkit.org
-# The site is served from the domain root. Pull request previews build with --baseurl /pr-preview/pr-<number>.
+# The site is served from the domain root. The development site adds _config.dev.yml on top of this file.
 baseurl: ""
 
 # Pages live in _pages/; a page's file name is its ID and its web address (policy.md -> /policy/).

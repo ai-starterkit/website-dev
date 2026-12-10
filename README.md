@@ -1,6 +1,8 @@
-# AI Starter Kit website
+# AI Starter Kit website (development)
 
-The public website for the AI Starter Kit at **ai-starterkit.org**: plain files in this repository, built by [Jekyll](https://jekyllrb.com/) and served by GitHub Pages. There is no database, server or third-party host.
+The development site for the AI Starter Kit, at **dev.ai-starterkit.org**: plain files in this repository, built by [Jekyll](https://jekyllrb.com/) and served by GitHub Pages. There is no database, server or third-party host.
+
+This is where the site is built and where content changes are made and checked. Until launch, **ai-starterkit.org** shows a placeholder published from [`ai-starterkit/website`](https://github.com/ai-starterkit/website). At launch, ai-starterkit.org switches to this repository and the placeholder repository is retired.
 
 - **Changing words, cards, links or images:** read [CONTRIBUTING.md](CONTRIBUTING.md). Everything happens in GitHub; there is nothing to install.
 - **AI coding agents (Claude Code, Codex):** read [AGENTS.md](AGENTS.md).
@@ -8,16 +10,14 @@ The public website for the AI Starter Kit at **ai-starterkit.org**: plain files 
 ## How a change reaches the site
 
 ```
-edit a file  ->  pull request  ->  checks + preview link  ->  merge  ->  live within minutes
+edit a file  ->  commit to main  ->  checks  ->  dev.ai-starterkit.org within minutes
 ```
 
-1. Someone edits a file on github.com (or a coding agent does) and proposes the change. GitHub opens a pull request.
-2. **Checks** run (`.github/workflows/checks.yml`): Jekyll builds the site, which first checks every content file against `_schema.yml`, then HTMLProofer checks internal links, images and alt text. A problem stops the pull request with a message naming the file.
-3. **A preview link** appears as a comment on the pull request (`.github/workflows/preview.yml`), at `ai-starterkit.org/pr-preview/pr-<number>/`.
-4. The editor opens the preview and checks the change. Anyone can be asked for a second look, but no approval is required.
-5. **Merging publishes** (`.github/workflows/publish.yml`): the site is built and pushed to the `gh-pages` branch, which GitHub Pages serves. GitHub documents up to 10 minutes.
+1. Someone edits a file on github.com and commits it to `main`. For a bigger change, or one made by a coding agent, the change goes through a pull request first; **checks** (`.github/workflows/checks.yml`) run on it, and merging it commits it to `main`.
+2. **Every change to `main` publishes** (`.github/workflows/publish.yml`): Jekyll builds the whole site, which first checks every content file against `_schema.yml`, then HTMLProofer checks internal links, images and alt text. If anything fails, nothing is published, the last good version stays up, and the failed run in the Actions tab names the file and the problem.
+3. **Each version replaces the last.** The built site goes straight to GitHub Pages, with no `gh-pages` branch and no preview folders. GitHub documents up to 10 minutes.
 
-Undo a change with the "Revert" button on its merged pull request, which opens a new pull request that restores the previous version.
+Undo a change with the "Revert" button on its commit or merged pull request.
 
 ## What lives where
 
@@ -51,11 +51,19 @@ bundle exec htmlproofer _site --disable-external --no-enforce-https
 
 ## Hosting
 
-- **Repository:** this one, `ai-starterkit/website`, public, on GitHub's free plan, which publishes public repositories with GitHub Pages at no cost. Anyone can view the files; only invited people can change them.
-- **Pages:** Settings > Pages, source "Deploy from a branch", branch `gh-pages`, folder `/`. The custom domain `ai-starterkit.org` is set there; "Enforce HTTPS" on.
-- **Domain:** DNS for ai-starterkit.org is in AXIM's Cloudflare account. The apex points to GitHub Pages and `www` is a CNAME to `ai-starterkit.github.io`, with Cloudflare's proxy on. Verify the domain for the organization (Settings > Pages in the organization) so no other account can claim it.
-- **Rules on `main`:** a ruleset requires a pull request and a passing "Build and check" (no approval needed), applies to administrators too, and blocks force pushes and deletion.
-- **Previews:** public but not indexed by search engines; removed when the pull request closes.
+- **Repository:** this one, `ai-starterkit/website-dev`, public, on GitHub's free plan, which publishes public repositories with GitHub Pages at no cost. Anyone can view the files; only invited people can change them.
+- **Pages:** Settings > Pages, source "GitHub Actions". The custom domain `dev.ai-starterkit.org` is set there; "Enforce HTTPS" on.
+- **Domain:** DNS for ai-starterkit.org is in AXIM's Cloudflare account. `dev` is a CNAME to `ai-starterkit.github.io`, set to "DNS only" so GitHub can issue its HTTPS certificate.
+- **Rules on `main`:** a ruleset blocks force pushes and deletion. It does not require a pull request, so content owners can commit straight to `main`; the publish workflow is the gate.
+- **Search engines:** every page tells them not to index it (`_config.dev.yml`), and the password screen keeps casual visitors out until launch.
+
+## At launch
+
+1. Remove the password screen: delete the `password_gate` block in `_data/site.yml`.
+2. In `.github/workflows/publish.yml`, build with `_config.yml` alone, so search engines may index the site, and delete `_config.dev.yml`.
+3. In `ai-starterkit/website`, Settings > Pages: remove the custom domain `ai-starterkit.org`. Then set it here, in place of `dev.ai-starterkit.org`, and turn on "Enforce HTTPS". The DNS records for ai-starterkit.org and `www` already point to GitHub Pages and stay as they are; the `dev` record can go.
+4. Archive `ai-starterkit/website`. Optionally rename it (for example to `website-placeholder`) and rename this repository to `website`; GitHub forwards the old names.
+5. From then on, changes to `main` go straight to ai-starterkit.org. If a separate step to check changes before they go live is wanted after launch, it needs its own repository again.
 - **Weekly link check:** `.github/workflows/links.yml` opens an issue when a resource link dies or moves.
 - **Updates:** Dependabot proposes updates to the pinned Actions and gems monthly, as ordinary pull requests.
 

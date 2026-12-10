@@ -1,0 +1,4 @@
+# Added on top of _config.yml when this repository publishes the development site.
+# Keeps the development site out of search engines, also after the password screen is gone.
+url: https://dev.ai-starterkit.org
+noindex: true
