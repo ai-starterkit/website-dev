@@ -585,3 +585,32 @@ a.cs-more:hover{border-color:var(--fill)}
 .site .grp h4{font-size:19px;color:var(--fg)}
 .grp .usecase h4{font-size:24px;margin:0 0 10px}
 @media (max-width:620px){.site .grp h4{font-size:17px}}
+
+/* ---------- Tiles with a prompt to copy (cards, style: uses) ---------- */
+.uses{display:flex;flex-wrap:wrap;gap:14px}
+.uses .use{flex:1 1 280px;gap:8px}
+.prompt{margin-top:auto;display:flex;flex-direction:column;gap:8px;background:var(--bg);border:1px solid var(--rule);border-left:3px solid var(--sage);border-radius:6px;padding:10px 12px}
+.site .prompt .prompt-t{margin:0;max-width:none;font-family:var(--f-mono);font-size:13px;line-height:1.5;color:var(--fg)}
+.prompt .ibtn{background:var(--card);color:var(--green);border-color:var(--green)}
+.prompt .ibtn:hover{background:var(--hover);border-color:var(--deep);color:var(--deep)}
+.prompt .ok{font-size:13px;font-weight:700;color:var(--green)}
+
+/* ---------- Step-by-step guides that open in place (guides) ---------- */
+.gd-card > summary{gap:7px}
+.cs-grid:has(.gd-card[open]) .gd-card{grid-column:1/-1}
+.gd-card:not([open]) > summary:hover{background:var(--hover)}
+.gd-body{display:flex;flex-direction:column;gap:18px;padding:4px 20px 20px;border-top:1px solid var(--rule);margin-top:2px;padding-top:18px}
+.gd-before,.gd-help{background:var(--panel);border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:6px}
+.gd-body .lbl{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--green)}
+.site .gd-before p,.site .gd-help p{margin:0;font-size:14.5px;color:var(--fg);max-width:none}
+.gd-help ul.plain{font-size:14.5px;max-width:none}
+.gd-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.gd-steps > li{display:flex;flex-direction:column;gap:7px;padding:16px 0;border-top:1px solid var(--rule)}
+.gd-steps > li:first-child{border-top:0;padding-top:0}
+.gd-steps > li:last-child{padding-bottom:0}
+.gd-steps .n{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--green)}
+.site .gd-steps h3,.site .gd-steps h4{font-size:19px;color:var(--fg)}
+.site .gd-steps p{margin:0;font-size:15px;color:var(--fg)}
+.gd-steps .prompt{margin-top:2px;max-width:66ch}
+.site .gd-steps .gd-note{font-size:14px;color:var(--muted)}
+@media (max-width:620px){.gd-body{padding:16px 14px 16px}}

@@ -1,0 +1,5 @@
+{%- comment -%}
+  A prompt to copy into an AI platform, with its copy button. The button's confirmation is read
+  out by screen readers. Parameters: text, button (default "Copy prompt"), done (default "Copied").
+{%- endcomment -%}
+<div class="prompt"><p class="prompt-t">{{ include.text | strip | escape }}</p><div class="row"><button class="ibtn" type="button" data-copy data-done="{{ include.done | default: "Copied" | sk_plain | escape }}">{{ include.button | default: "Copy prompt" | sk_md }}</button><span class="ok" role="status"></span></div></div>
