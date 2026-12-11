@@ -44,8 +44,10 @@ jobs:
       - name: Build the site (stops on any content problem)
         run: bundle exec jekyll build --strict_front_matter --config _config.yml,_config.dev.yml --baseurl "${{ steps.pages.outputs.base_path }}"
 
+      # The links start with the base address worked out above, which is not a folder in _site, so the
+      # check reads them without it.
       - name: Check internal links, images and alt text
-        run: bundle exec htmlproofer _site --disable-external --no-enforce-https
+        run: bundle exec htmlproofer _site --disable-external --no-enforce-https --swap-urls "^${{ steps.pages.outputs.base_path }}/:/"
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
