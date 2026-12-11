@@ -69,3 +69,21 @@ if (gateForm) {
     });
   });
 }
+
+// Prompts to copy: the button copies the prompt beside it and says so in words.
+document.querySelectorAll('.prompt [data-copy]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var box = b.closest('.prompt');
+    var text = box.querySelector('.prompt-t').textContent.trim();
+    var ok = box.querySelector('.ok');
+    var done = function () { ok.textContent = b.dataset.done; setTimeout(function () { ok.textContent = ''; }, 2200); };
+    var fallback = function () {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta); done();
+    };
+    try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+  });
+});

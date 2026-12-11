@@ -1,0 +1,44 @@
+{%- comment -%}
+  Step-by-step guides that open in place, such as one per AI platform. Each guide shows as a card
+  with its tag, name and summary; selecting it opens the numbered steps, and opening one closes
+  the other. A step takes a title, text, a list of points, a prompt to copy, a button with its
+  link, and a note. "help" is a closing list, such as what to do when something goes wrong.
+{%- endcomment -%}
+{%- assign s = include.s -%}
+{%- assign guides = s.guides | where_exp: "x", "x.show != false" -%}
+<div class="sec"{% if s.id %} id="{{ page.anchor_prefix }}{{ s.id }}"{% endif %}>{% include sec-head.html s=s %}{{ s.body | sk_md_block }}
+  <div class="cs-grid">
+  {%- for g in guides %}
+    <details class="card cs-card gd-card" name="{{ page.anchor_prefix }}{{ s.id | default: 'guides' }}">
+      <summary>
+        {%- if g.tag %}<span class="tag">{{ g.tag | sk_md }}</span>{% endif -%}
+        <span class="cs-head">{{ g.name | sk_md }}</span>
+        {%- if g.summary %}<span class="cs-sum">{{ g.summary | sk_md }}</span>{% endif -%}
+        <span class="go"><span class="open">{{ s.open_label | default: "Show the steps ↓" | sk_md }}</span><span class="shut">{{ s.close_label | default: "Hide the steps ↑" | sk_md }}</span></span>
+      </summary>
+      <div class="gd-body">
+        {%- if g.before %}
+        <div class="gd-before">{% if s.before_label %}<b class="lbl">{{ s.before_label | sk_md }}</b>{% endif %}{{ g.before | sk_md_block }}</div>
+        {%- endif %}
+        <ol class="gd-steps">
+        {%- for st in g.steps %}
+          <li><span class="n">{{ s.step_label | default: "Step" | sk_md }} {{ forloop.index }}</span><{{ hx | default: "h3" }}>{{ st.title | sk_md }}</{{ hx | default: "h3" }}>
+            {{- st.text | sk_md_block -}}
+            {%- if st.prompt %}{% include prompt.html text=st.prompt button=s.copy_button done=s.copied_message %}{% endif -%}
+            {%- if st.button %}<div class="row">{% include button.html label=st.button link=st.link class="btn" %}</div>{% endif -%}
+            {%- if st.points.size > 0 %}<ul class="plain">{% for li in st.points %}<li>{{ li | sk_md }}</li>{% endfor %}</ul>{% endif -%}
+            {%- if st.note %}<p class="gd-note">{{ st.note | sk_md }}</p>{% endif -%}
+          </li>
+        {%- endfor %}
+        </ol>
+        {%- if g.help.size > 0 or g.link_text %}
+        <div class="gd-help">{% if g.help_heading %}<b class="lbl">{{ g.help_heading | sk_md }}</b>{% endif %}
+          {%- if g.help.size > 0 %}<ul class="plain">{% for li in g.help %}<li>{{ li | sk_md }}</li>{% endfor %}</ul>{% endif -%}
+          {%- if g.link_text %}{% assign more_url = g.link | sk_link %}<p><a class="more" href="{{ more_url }}"{{ more_url | sk_target }}>{{ g.link_text | sk_md }}</a></p>{% endif -%}
+        </div>
+        {%- endif %}
+      </div>
+    </details>
+  {%- endfor %}
+  </div>
+</div>

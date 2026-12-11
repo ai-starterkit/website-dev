@@ -26,9 +26,10 @@ sections:
     fields: [heading, subheading, badge, body, points, source, link_text, link, style]
     styles: [plain, note]
   cards:
-    fields: [heading, subheading, body, kicker, button, columns, style, items, parts]
+    fields: [heading, subheading, body, kicker, button, button_done, columns, style, items, parts]
     required: [style]
     styles:
+      uses: { items: { fields: [title, text, prompt, show], required: [title] } }   # tiles, each with a prompt to copy
       kit: { items: { fields: [title, badge, text, button, link, show], required: [title, link] } }
       criteria: { items: { fields: [title, text, show], required: [title] } }
       timeline: { items: { fields: [title, text, show], required: [title] } }
@@ -42,6 +43,11 @@ sections:
     fields: [heading, subheading, credit, body, steps, outputs_heading, outputs, button, link, bot_name, bot_badge, bot_greeting, example_prompt, input_placeholder]
     lists:
       steps: { fields: [title, text], required: [title] }
+  guides:   # step-by-step guides that open in place, one per platform
+    fields: [heading, subheading, body, open_label, close_label, step_label, before_label, copy_button, copied_message, guides]
+    required: [guides]
+    lists:
+      guides: { fields: [name, tag, summary, before, steps, help_heading, help, link_text, link, show], required: [name, steps] }
   callout:
     fields: [label, heading, body, buttons]
     required: [heading]

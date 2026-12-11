@@ -1,6 +1,8 @@
 {%- comment -%}
   A set of cards. The style sets how they look and where they come from:
-    kit, criteria, timeline, split, learn, community: cards listed in the section's own "items"
+    kit, criteria, timeline, split, learn, community, uses: cards listed in the section's own "items"
+    (a uses card is a tile with a title, a line of text and a prompt to copy; "button" and
+    "button_done" name the copy button and its confirmation)
     (a community card takes new_tab: true to open its link in a new tab, and plain: true for a neutral card)
     source, context, resource: resource cards from _resources/ whose page and section match this
     section, in "order"
@@ -91,6 +93,17 @@
     {%- assign url = it.link | sk_link -%}
     <div class="step"><span class="n">{{ it.label | sk_md }}</span><{{ hx | default: "h3" }}>{{ it.title | sk_md }}</{{ hx | default: "h3" }}>{% if it.details %}<span class="w">{{ it.details | sk_md }}</span>{% endif %}<p>{{ it.text | sk_md }}</p>{% if url != "" %}<a class="more" href="{{ url }}"{{ url | sk_target }}>{{ it.link_text | sk_md }}</a>{% endif %}</div>
   {%- endfor -%}
+  </div>
+</div>
+
+{%- when "uses" -%}
+<div class="sec"{{ anchor }}>{% include sec-head.html s=s %}{{ s.body | sk_md_block }}
+  <div class="uses">
+  {%- for it in items %}
+    <div class="card use"><{{ hx | default: "h3" }}>{{ it.title | sk_md }}</{{ hx | default: "h3" }}>{% if it.text %}<p>{{ it.text | sk_md }}</p>{% endif %}
+      {%- if it.prompt %}{% include prompt.html text=it.prompt button=s.button done=s.button_done %}{% endif -%}
+    </div>
+  {%- endfor %}
   </div>
 </div>
 
