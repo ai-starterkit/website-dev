@@ -7,18 +7,18 @@ anchor_prefix: tl-
 sections:
   - type: hero
     kicker: Teaching & Learning
-    heading: Use AI to design courses grounded in how people learn
-    lead: AI can draft a syllabus, a quiz or a lesson in seconds. The hard part is still making sure the goals, the assessments and the class activities fit together so students actually learn. This page gives faculty a framework from the learning sciences for doing that with AI, plus free tools to try it on their own course today.
+    heading: Using AI to design courses could improve how people learn
+    lead: AI can be used to draft a syllabus, a quiz or a lesson in seconds. Faculty and their institutions want to identify ways the goals, the assessments and the class activities can be made to fit together so students actually learn. This page gives faculty an example framework developed based on insights from the learning sciences for doing that with AI, plus free tools to test out this framework on their own courses.
     on_this_page_label: On this page
   - type: cards
     id: audience
     style: learn
-    heading: This page is for you if…
+    heading: This page can be helpful for you if…
     items:
       - title: You teach a course
-        text: and want AI to help with your objectives, assignments or class activities. No AI experience needed.
+        text: and want to use AI that can help with your objectives, assignments or class activities. No AI experience needed.
         label: Start here
-        link_text: Try it on a real task →
+        link_text: Try the framework on a real task →
         link: "#tl-try-it"
         details: About 5 minutes
       - title: You design courses or support faculty
@@ -42,13 +42,13 @@ sections:
       - title: Built with faculty
         text: More than 75 faculty from broad-access institutions helped design the AI for Learning course.
       - title: Led by educators, free to use
-        text: Led by CMU's Open Learning Initiative, College of the Canyons and SUNY. Openly licensed.
+        text: Led by CMU's Open Learning Initiative, College of the Canyons and SUNY. Free to use.
   - type: framework
     id: framework
     on_this_page: "1 · The framework"
   - type: try_it
     id: try-it
-    on_this_page: "2 · Try it on a real task"
+    on_this_page: "2 · Try the framework on a real task"
   - type: library
     id: library
     on_this_page: "3 · Prompt & Skill Library"
@@ -65,7 +65,7 @@ sections:
       - title: "4 partners"
         text: SUNY, the California Community Colleges, UNCF and CMU's Open Learning Initiative work together in the network.
       - title: Jan 2027
-        text: The first cohort of campus teams starts the AI for Teaching and Learning Institute, then shares what it builds openly.
+        text: The first cohort of campus teams is projected to start the AI for Teaching and Learning Institute, then share learnings from what it builds.
   - type: cards
     id: learn-more
     style: learn
@@ -74,13 +74,13 @@ sections:
       - title: AI for Learning course
         label: On your own
         details: Free · self-paced · nine weeks
-        text: "Three modules follow the framework: AI foundations and learning objectives; assessments and activities; instructional content and chatbots. More than 75 faculty helped design it, and it's openly licensed."
+        text: "Three modules follow the framework: AI foundations and learning objectives; assessments and activities; instructional content and chatbots. More than 75 faculty helped design it, and it's free of charge."
         link_text: View the course ↗
         link: https://oli.cmu.edu/courses/ai-for-learning/
       - title: AI for Teaching and Learning Institute
         label: With a team
         details: Five months · coached · first cohort January 2027
-        text: Campus teams of faculty, staff and administrators take the course together, then apply it to one project with a coach and share the result openly.
+        text: Campus teams of faculty, staff and administrators take the course together, then apply it to one project with a coach and share the result.
         link_text: Learn more ↗
         link: https://www.cccco.edu/cccco-academic-affairs-project-ai-for-teaching-and-learning-institute-ai4tl/
       - title: AI 4 Learning Network
@@ -93,12 +93,12 @@ sections:
     id: resources
     style: resource
     on_this_page: Resources
-    heading: Resources we've checked
-    subheading: Each one is tagged with the part of the framework it supports.
+    heading: Additional resources
+    subheading: Each resource is tagged with the part of the framework it can help support.
   - type: cta
     id: join
     style: join
-    kicker: Open to everyone
+    kicker: Open to nonprofit or higher education institutions
     heading: Join the Teaching & Learning initiative
     body: Help faculty use AI to design courses that work.
     button: Join the initiative →

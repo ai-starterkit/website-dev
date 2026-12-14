@@ -6,15 +6,15 @@ description: Help with writing or updating your institution's AI policy, includi
 sections:
   - type: hero
     heading: AI Policy
-    lead: Help with writing or updating your institution's AI policy.
-    body: Faculty, staff and students are already using AI, and many institutions are still deciding what the rules should be. This page helps you write or update a policy that covers how AI is used, bought and governed, drawing on what peer institutions have already adopted.
+    lead: Helpful insights for writing or updating your institution's AI policy.
+    body: Faculty, staff and students are already using AI, and many institutions are still deciding what the rules for use should be. This page gives helpful insight to consider as you write or update a policy that covers how AI is used, bought or governed, drawing on learnings from what peer institutions have already adopted.
   - type: text
     id: what-to-do-first
-    heading: What should I do first?
+    heading: What factors should I consider?
     points:
-      - "Collect what you already have: AI guidance, syllabus statements, and your rules on procurement and data."
-      - Download the Policy Agent, add it to an AI platform your institution has approved, and ask it for feedback on your draft. The [setup steps](#set-up) take a few minutes.
-      - Compare your draft with the resources below, then take it through your institution's usual review and approval.
+      - "Collect and review what you already have: AI guidance, syllabus statements, and your rules on procurement and data."
+      - Download the Policy Agent, add it to an AI platform your institution has approved, and ask it questions about your draft policy to get helpful insights and feedback on it. The [setup steps](#set-up) take a few minutes.
+      - Compare your draft policy with the resources below for additional learnings on how to improve or refine it. Your draft policy must be put through your institution's usual review and approval process before adoption.
   - type: group
     id: policy-agent
     kicker: AI skill for Claude and ChatGPT
@@ -187,12 +187,12 @@ sections:
     button: Visit ↗
   - type: text
     id: trust
-    heading: Can I trust this?
-    body: UNCF and Unicon built the Policy Agent with chief information officers at UNCF member institutions, who tested earlier versions through a community of practice. Their feedback and the Policy working group's shape each new version. The Policy Agent informs your work; decisions stay with your institution's own review and approval.
+    heading: How we assembled these resources
+    body: UNCF and Unicon built the Policy Agent with chief information officers at UNCF member institutions, who tested earlier versions through a community of practice. The Policy Agent can provide insights to inform your work; decisions on adoption of a policy must be made based on your institution's own review and approval process.
   - type: text
     id: who-has-done-it
-    heading: Who has already done it?
-    body: CIOs from UNCF member institutions have used the Policy Agent and shaped its current version. Now that it is available as a skill, we would like to hear from institutions of different types and sizes that try it on their own policies. [Tell us how it went](contact).
+    heading: Who has already used the Policy Agent?
+    body: CIOs from HBCU member institutions have used the Policy Agent, and their insights helped to shape the current version. Now that it is available as a skill, we would like to hear from higher education institutions of different types and sizes that try it on their own policies. [Tell us how it went](contact).
   - type: cta
     id: convening
     show: false
@@ -205,7 +205,7 @@ sections:
   - type: cta
     id: join
     style: join
-    kicker: Open to everyone
+    kicker: Open to nonprofit or higher education institutions
     heading: Join the Policy initiative
     body: Help build practical AI policy resources that any institution can adapt.
     button: Join the initiative →

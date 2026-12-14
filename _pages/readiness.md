@@ -60,7 +60,7 @@ sections:
           - title: You have one area in mind
             label: Start here
             details: Examine a specific area or project
-            text: Take a closer look at one area or proposed project, starting with how one university chose an AI platform.
+            text: Take a closer look at one area or proposed project, starting with an example of how an institution chose an AI platform.
             link_text: See focused resources →
             link: "#choosing-a-platform"
           - title: You are not sure where to start
@@ -73,9 +73,9 @@ sections:
         body: |
           **Neutral by design.** The Starter Kit team built one of these assessments, and it sits alongside the others as one option among many.
 
-          **A short, trusted list.** The AI Maturity Assessment working group chooses a small set of tools with broad-access institutions in mind, so you can choose quickly. Each card names its publisher, license and year. Last reviewed November 2026.
+          **How we assembled these resources.** The AI Maturity Assessment working group evaluated these assessments with broad-access institutions in mind. Each card names its publisher, license and year. Last reviewed November 2026.
 
-          **More on the way.** Partners including UNCF, Ed Advancement and SRI are developing further assessments, which we will add as they become available.
+          **More on the way.** The assessments linked to this page may be modified or updated as new insights or assessments become available.
       - type: text
         id: what-to-do-first
         heading: Before you start
@@ -159,7 +159,7 @@ sections:
   - type: cta
     id: join
     style: join
-    kicker: Open to everyone
+    kicker: Open to nonprofit or higher education institutions
     heading: Join the AI Maturity Assessment initiative
     body: Help shape how institutions assess their readiness for AI and decide what to do next.
     button: Join the initiative →

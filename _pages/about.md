@@ -6,24 +6,24 @@ description: A shared effort to give broad-access colleges and universities prac
 sections:
   - type: hero
     heading: About the AI Starter Kit
-    lead: A collective effort to give broad-access institutions practical AI tools and guidance, shaped by the institutions that will use them.
+    lead: A collective effort to give broad-access institutions practical AI tools and guidance, shaped by insights from peer institutions.
   - type: text
     id: why-it-exists
     heading: Why it exists
-    body: Broad-access institutions are under increasing pressure to improve student outcomes, strengthen workforce alignment, and operate efficiently with limited resources, and AI is beginning to reshape how they work. But advancing AI adoption isn’t primarily a tooling challenge. It’s a capacity and infrastructure challenge. The AI Starter Kit builds the connective layer that helps institutions learn from one another, reduce duplication, and take a practical next step.
+    body: Broad-access institutions are under increasing pressure to improve student outcomes, strengthen workforce alignment, and operate efficiently with limited resources, and AI is beginning to reshape how broad-access institutions work. But advancing AI adoption isn’t primarily a tooling challenge. It’s also a capacity and infrastructure challenge. The resources of the AI Starter Kit build the connective layer that can help institutions learn from one another, reduce duplication, and make decisions about a practical next step.
   - type: cards
     id: how-we-work
     style: criteria
     heading: How we work
     items:
       - title: Built with institutions
-        text: People from HBCUs, community colleges and universities shape each tool and help test it.
+        text: People from HBCUs, community colleges and universities helped to shape each tool and test it.
       - title: Curated what’s working
-        text: For each area, we point to a few vetted resources, with a note on what each is best for.
+        text: For each area, we point to a few example resources, with a suggestion on what each can be used for.
       - title: Build only what's missing
         text: If a tool already exists, we don’t recreate it. We only build where there's a real gap.
-      - title: Open to adapt
-        text: Everything we build is openly licensed as a public good, so your campus can adapt it to fit.
+      - title: Public good
+        text: Resources are intended as a public good, and may be adapted for your institution’s non-commercial purposes.
   - type: cards
     id: how-it-started
     style: timeline

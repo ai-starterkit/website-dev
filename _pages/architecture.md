@@ -6,46 +6,46 @@ description: Figure out which tools and architectures fit the problems you want 
 sections:
   - type: hero
     heading: Technology Architecture
-    lead: What enterprise AI stacks could look like for broad-access institutions, such as community colleges and HBCUs, with templates and tools that make them attainable for institutions with limited technical capacity.
-    body: Most institutions already pay for systems with AI built in, and new tools arrive constantly. Planning your architecture first helps you choose what fits your problems, budget and team, and avoid being locked in to one vendor.
+    lead: This section provides example enterprise AI stacks and other resources that could be helpful for broad-access institutions, such as community colleges and HBCUs, with templates and tools that may make them attainable for institutions with limited technical capacity.
+    body: Most institutions already pay for systems with AI built in, and new tools arrive constantly. Planning your institution’s architecture can help inform the choice of what fits an institution’s problems, budget and team.
   - type: text
     id: what-to-do-first
-    heading: What should I do first?
+    heading: What factors should I consider?
     points:
       - Name two or three problems you want AI to help solve, such as slow answers to common student questions or hours spent on manual data entry.
       - List what you run today, including AI features already built into products you use, and gather any diagrams or documentation.
-      - Request access to the Architecture Bot and describe your problems and environment.
-      - Review the options it suggests with your IT team and the people who will use the solution.
+      - The Architecture Bot (accessible to higher education institutions by request) may provide helpful insight into your institution’s needs and environment.
+      - Review the Architecture Bot’s suggestions with your IT team and the people who will use the solution.
   - type: bot
     id: architecture-bot
     heading: Architecture Bot
     credit: Developed with Ed Advancement and a working group of campus technology leaders
-    body: The Architecture Bot helps institutional IT teams turn AI use cases into candidate early architectures. A working version is being tested now, and an improved version will be ready for institutions in the AI Starter Kit Implementation Pilot in early 2027.
+    body: The Architecture Bot may provide insights that help institutional IT teams turn AI use cases into candidate early architectures. Higher education institutions may request access where indicated.
     steps:
       - title: Step 1 · Describe
         text: "The problems you want to solve with AI, and your current environment: diagrams, documentation or a few quick questions."
       - title: Step 2 · Map capabilities
-        text: The bot translates your use cases into the capabilities you need, described independently of any product or vendor.
+        text: The bot translates your use cases into the capabilities your institution may consider, described independently of any product or vendor.
       - title: Step 3 · Compare options
-        text: Several candidate architectures, each with the capabilities it covers, its tradeoffs and the criteria that would favor it.
-    outputs_heading: "Each option the bot suggests includes:"
+        text: Several candidate architectures are suggested, each with the capabilities it could cover, its potential tradeoffs and the criteria that might favor it.
+    outputs_heading: "Each option the Architecture Bot suggests includes:"
     outputs:
-      - A short summary
+      - A short summary of each candidate architecture
       - A diagram of the main components and how data moves between them
-      - How it works and connects to your current systems
-      - Which capabilities it covers, and which it leaves open
-      - "Tradeoffs: cost, staffing and skills, time to value, vendor lock-in, privacy and security, and accuracy risk"
-      - When an institution should choose it
+      - How each candidate architecture might work and connect to your current systems
+      - Which capabilities a candidate architecture might cover, and which it leaves open
+      - "Potential tradeoffs: cost, staffing and skills, time to value, vendor lock-in, privacy and security, and accuracy risk"
+      - Helpful insights for when an institution might choose a candidate architecture
     button: Request access to the Architecture Bot →
     link: https://shrsvc.educationfinanceinstitute.org/register/?id=8252012c-94e7-48e3-9cd0-1cc8d4ee324f
   - type: text
     id: trust
-    heading: Can I trust this?
-    body: "The bot describes the capabilities you need before it names any product, and every option lists its tradeoffs: cost, staffing, vendor lock-in, privacy and accuracy risk. Ed Advancement develops it with a working group of campus technology leaders who test each version. Its suggestions are a starting point for your IT team's own planning."
+    heading: How we assembled these resources
+    body: "The Architecture Bot output includes a description of the capabilities of each candidate architecture it proposes your institution may consider in deciding on its desired solution. The output for every option also lists its potential tradeoffs: cost, staffing, vendor lock-in, privacy and accuracy risk. The current version of the Architecture Bot was developed through a collaboration of Ed Advancement with a working group of campus technology leaders who tested each version. The suggestions output by the Architecture Bot can be a helpful starting point for your IT team's own planning."
   - type: examples
     id: example-architectures
     heading: Who has already done it?
-    subheading: The working group is collecting reference architectures from institutions and will add them here once reviewed. Has your institution built an AI architecture others could learn from? Tell us.
+    subheading: The campus technology leaders working group is reviewing reference architectures from other institutions and this section may be modified to add them. Has your institution built an AI architecture others could learn from? Tell us.
     examples:
       - title: Large State University
         show: false
@@ -89,14 +89,14 @@ sections:
     badge: Early stage
     heading: Toward an open education AI stack
     body: |-
-      Over time, the working group plans to extend this work into a fuller toolkit for designing and adopting a long-term AI stack. That likely means finding gaps in today’s market and filling them with open-source components that institutions can run in their own environments.
+      Over time, the working group plans to extend this work into a fuller toolkit that provides insights into designing and adopting a long-term AI stack. That work may include analyzing gaps in today’s market and identifying open-source components that may address that gap along with information that institutions may use to make decisions about their own environments.
 
-      No partner leads this part of the work yet. In the meantime, these are platforms institutions are already experimenting with.
+      No working group leads this part of the work for the kit yet. The case studies below provide examples of platforms and the institutions already working with them.
   - type: cards
     id: stack-examples
     style: source
     columns: 3
-    heading: Platforms institutions are experimenting with
+    heading: Platforms and institutions using them
     subheading: Examples from the field, listed for reference.
     button: Visit ↗
   - type: callout
@@ -114,7 +114,7 @@ sections:
   - type: cta
     id: join
     style: join
-    kicker: Open to everyone
+    kicker: Open to nonprofit or higher education institutions
     heading: Join the Technology Architecture initiative
     body: Help IT teams plan the systems behind campus AI.
     button: Join the initiative →

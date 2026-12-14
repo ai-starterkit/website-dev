@@ -8,7 +8,7 @@ sections:
   - type: hero
     kicker: By broad-access institutions, for broad-access institutions
     heading: From Isolated Experiments to Shared Resources and Infrastructure
-    lead: Curated, openly licensed AI tools and guides any institution can find, reuse, and build on.
+    lead: Curated AI tools and guides that any institution can use for non-commercial purposes, reuse, and build on.
     parts:
       - type: text
         id: what-is-it
@@ -20,14 +20,14 @@ sections:
     id: kit-cards
     style: kit
     heading: What's in the AI Starter Kit
-    subheading: Curated tools and resources for every stage of AI adoption.
+    subheading: Curated tools and resources to assist AI adoption.
     items:
       - title: AI Maturity Assessment
-        text: Determine your institution's preparedness for AI adoption with assessments peers already use, plus case studies.
+        text: Gain insight into your institution's preparedness for AI adoption using assessments peers already use, plus case studies.
         button: Open →
         link: readiness
       - title: Policy
-        text: Create and refine your institution’s AI policy with resources and a Policy Agent that draw on what peer institutions have already adopted.
+        text: Create and refine templates to develop your institution’s AI policy using resources and a Policy Agent that draw on what peer institutions have already adopted.
         button: Open →
         link: policy
       - title: Technology Architecture
@@ -49,7 +49,7 @@ sections:
   - type: text
     id: who-its-for
     heading: Who It’s For
-    body: Institutional leaders, Chief AI Officers, IT staff, and intermediary organizations driving or supporting AI transformation at their own or partner institutions.
+    body: Institutional leaders, Chief AI Officers, IT staff, and intermediary organizations driving or supporting AI transformation at their own or partner nonprofit or higher education institution.
   - type: cta
     id: get-involved
     style: band
@@ -59,6 +59,6 @@ sections:
     points:
       - Reach out to learn more about the Starter Kit and how you can get involved.
       - Join a working group focused on policy, architecture, maturity assessment, or teaching and learning innovation.
-      - Share a use case,  suggest a resource, or tell us how a tool worked on your campus.
+      - Share a use case, suggest a resource, or tell us how a tool worked to develop resources for your campus.
       - Register your interest. There's no commitment, and we'll tell you when new tools launch.
 ---

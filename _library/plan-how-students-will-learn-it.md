@@ -1,5 +1,5 @@
 ---
-title: "Plan how students will learn it"
+title: "Plan how students can learn it"
 kind: prompt
 part: Instruction
 order: 1

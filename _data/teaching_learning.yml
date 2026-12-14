@@ -9,8 +9,8 @@
 # page; library also filters the library to this part. Placeholders {n} and {total} are filled in.
 
 framework:
-  heading: "The framework: aligned backward design"
-  subheading: Backward design starts with learning outcomes, then decides what evidence will show students reached them, then plans how students will learn and practice. All three stay aligned, and evidence from students' work shows what to improve.
+  heading: "Example framework: aligned backward design"
+  subheading: According to the work of Wiggins & McTighe, backward design starts with learning outcomes, then decides what evidence will show students reached them, then plans how students will learn and practice. All three stages need to stay aligned, and evidence from students' work shows what to improve.
   hint: "Interactive: click each part of the model to see where AI helps"
   progress: "{n} of {total} explored"
   progress_complete: All {total} explored
@@ -21,17 +21,17 @@ framework:
   science_label: The learning science
   uses_label: Use on this page
   next_label: "Next:"
-  footnote: Grounded in backward design (Wiggins & McTighe), constructive alignment (Biggs) and the learning engineering approach behind CMU's Open Learning Initiative.
+  footnote: This section is developed on publications about backward design (Wiggins & McTighe), constructive alignment (Biggs) and the learning engineering approach behind CMU's Open Learning Initiative.
   parts:
     - name: Outcomes
       number: "01"
       short_name: Outcomes
-      question: What should students be able to do by the end?
+      question: What is the desired outcome for students?
       where_ai_helps:
         - Write clear objectives for a unit, with what would show each one
         - Get expert-style feedback on objectives you already have
         - Break a big goal into the component skills it needs
-      learning_science: "Backward design starts with learning outcomes: decide what students should be able to do, then what evidence would show it, then plan how they'll learn it. Clear outcomes name a capability you can see, not just a topic to cover."
+      learning_science: "The backward design framework starts with learning outcomes: decide what students should be able to do, then what evidence would show it, then plan how they'll learn it. Clear outcomes name a capability you can see, not just a topic to cover."
       use_on_this_page:
         - label: "Try it: rewrite my objectives"
           link: try-it
@@ -88,14 +88,14 @@ framework:
         - label: AI for Teaching and Learning Institute
           link: "#tl-involved"
 try_it:
-  heading: Try it on a real task
-  subheading: The AI for Learning Companion is a chatbot built on this framework. Pick the situation that sounds most like yours, copy the starter prompt, and paste it into the companion.
+  heading: Try the framework on a real task
+  subheading: The AI for Learning Companion is a chatbot built based on insights from this framework. Pick the example scenario that sounds most like yours, copy the starter prompt, and paste it into the companion.
   steps:
     - Copy the prompt
     - Open the companion
     - Paste, then fill in the [brackets] with your course
   prompt_label: Starter prompt
-  result_label: You'll get
+  result_label: "Chatbot output:"
   copy_button: Copy prompt
   open_button: Open the companion ↗
   companion_link: https://www.playlab.ai/project/cm9k4yjyu07phoeihrffm3qi7
@@ -106,28 +106,28 @@ try_it:
       prompt: |-
         I teach [course] to [who your students are]. Here are my current learning objectives: [paste them].
         Rewrite each one so it names something students can do that I could see or assess. For each, tell me what student work would show they've met it.
-      you_get: objectives you can actually assess, and a first idea of how to assess each one.
+      you_get: objectives you can assess, and ideas for how to assess each one.
     - quote: “Students can hand in a polished essay in minutes with AI. I can't tell what they actually learned.”
       part: Assessment
       prompt: |-
         Here is an assignment I give: [paste it]. Its goal is for students to [what they should be able to do].
         If a student uses AI on it, what would the result still show about their learning, and what wouldn't it? Suggest one revision that keeps the goal but asks students to show their own thinking.
-      you_get: an honest check on the assignment and one revision you could use this term.
+      you_get: an analysis of the assignment and proposed revisions you could consider using.
     - quote: “Students do the reading, but on the test they still can't apply the idea to a new problem.”
       part: Instruction
       prompt: |-
         My students read about [topic] but can't apply it to new problems. I want them to be able to [goal].
         Design a 15-minute class activity: one worked example that shows each step, one practice problem for students to try, and feedback for the most common mistake.
-      you_get: a short activity that gives students practice, not just more to read.
+      you_get: a suggested activity that could give students practice, not just more to read.
 comparison:
   heading: How is this different from a general chatbot?
   summary: See the same request answered both ways
   request_label: Request
   general_label: General-purpose chatbot
-  companion_label: AI for Learning Companion
+  companion_label: AI for Learning Companion Chatbot
   missing_label: Missing
   aligned_label: Aligned
-  footnote: Illustrative examples that show the pattern. The companion starts from what students should learn.
+  footnote: Illustrative examples that show the pattern. The companion starts from what students may learn.
   tabs:
     - name: Outcomes
       request: Write learning objectives for my intro statistics course.
@@ -169,8 +169,8 @@ comparison:
       aligned: Instruction gives practice with feedback.
 library:
   heading: Prompt & Skill Library
-  subheading: Ready to go further? Prompts for each part of the framework, to use in whatever AI tool your institution supports. Skills are coming soon.
-  guide_heading: New to prompts? Here's how to use this library
+  subheading: Ready to go further? This section provides suggested prompts for each part of the backward design framework that can be used with whatever AI tool your institution supports.
+  guide_heading: New to prompts? Here's a suggestion for how to use this library
   guide_steps:
     - Pick the part of your course you're working on, using the filters below.
     - "Copy a prompt. Create prompts help you draft; Review prompts give you expert-style feedback on your own work."

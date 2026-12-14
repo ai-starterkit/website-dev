@@ -1,5 +1,5 @@
 ---
-title: "Design an assessment that shows real learning"
+title: "Design an assessment that can show real learning"
 kind: prompt
 part: Assessment
 order: 1
