@@ -24,7 +24,7 @@ sections:
       - type: bot
         id: about-the-agent
         heading: What it is
-        credit: Developed with UNCF and Unicon
+        credit: Developed by UNCF
         body: |
           The Policy Agent helps institutional leaders, faculty, IT teams and policy committees develop, review and improve AI policies and related guidance. It turns complex policy questions into practical decisions and actions.
 
@@ -188,7 +188,7 @@ sections:
   - type: text
     id: trust
     heading: How we assembled these resources
-    body: UNCF and Unicon built the Policy Agent with chief information officers at UNCF member institutions, who tested earlier versions through a community of practice. The Policy Agent can provide insights to inform your work; decisions on adoption of a policy must be made based on your institution's own review and approval process.
+    body: The Policy Agent was built based on insights from a collaboration between UNCF and chief information officers (CIOs) at HBCU member institutions, who tested earlier versions through a community of practice. The Policy Agent can provide insights to inform your work; decisions on adoption of a policy must be made based on your institution's own review and approval process.
   - type: text
     id: who-has-done-it
     heading: Who has already used the Policy Agent?

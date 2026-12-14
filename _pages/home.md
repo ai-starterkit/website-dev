@@ -9,6 +9,7 @@ sections:
     kicker: By broad-access institutions, for broad-access institutions
     heading: From Isolated Experiments to Shared Resources and Infrastructure
     lead: Curated AI tools and guides that any institution can use for non-commercial purposes, reuse, and build on.
+    body: "PLEASE NOTE: DISCLAIMER INTRO WILL BE PLACED HERE."
     parts:
       - type: text
         id: what-is-it

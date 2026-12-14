@@ -2,13 +2,13 @@
 # This page's words, as an ordered list of sections. CONTRIBUTING.md explains each section type.
 # Links take a page ID (a file name in _pages/, such as policy), a web address or an email address.
 browser_title: AI Maturity Assessment
-description: Openly accessible AI maturity assessments for broad-access colleges and universities.
+description: Example AI maturity assessments, available free of charge, for broad-access colleges and universities.
 sections:
   - type: hero
     kicker: AI Maturity Assessment
-    heading: Find out where your institution stands with AI, and what to do next
-    lead: Every institution starts from a different place. This page brings trusted assessments together so you can see where you stand, compare your options, and leave with concrete next steps for your students, faculty and staff.
-    body: Readiness is your capacity to adopt AI well. Maturity is how far you have already gone. Most tools here measure one or both.
+    heading: Gain insight into where your institution stands with AI, and possible next steps
+    lead: Every institution starts from a different place. This page brings together example assessments that could help you gain insight into where your institution stands, compare options, and identify possible next steps for your students, faculty and staff.
+    body: Readiness is your capacity to adopt AI well. Maturity is how far you have already gone. Most assessments here measure one or both.
     on_this_page_label: On this page
     parts:
       - type: quadrant
@@ -22,39 +22,39 @@ sections:
         intro_title: Four places an institution can stand
         intro_text: Select a quadrant to see what it means. The deeper the green, the further along the institution is.
         footnote: "[Lynnerup & Ansell AI Readiness and Maturity Framework ↗](https://self-assessment.lynnerupansell.ai)"
-        caption: "The assessments below help you find where your institution stands. [Compare assessments →](#assess-overall)"
+        caption: "The example assessments below could help you gain insight into where your institution stands. [Compare assessments →](#assess-overall)"
         quadrants:
           - title: Untapped upside
             where: High readiness, low maturity
-            text: The capacity is in place and the value is still to be captured.
+            text: The capacity may be in place, with value still to be captured.
             icon: rise
           - title: Leading the field
             where: High readiness, high maturity
-            text: Practice and capacity reinforce each other, and the work now is to extend the lead.
+            text: Practice and capacity may reinforce each other, and the focus could be on extending the lead.
             icon: flag
           - title: Catching up
             where: Low readiness, low maturity
-            text: Both are early, and there is a clear place to start.
+            text: Both are early, and there may be a clear place to start.
             icon: sprout
-          - title: Foundations will pay off fast
+          - title: Foundations could pay off quickly
             where: Low readiness, high maturity
-            text: Use is ahead of the supports, so investment in governance, data and skills pays off quickly.
+            text: Use may be ahead of the supports, so investment in governance, data and skills could pay off quickly.
             icon: columns
   - type: group
     id: get-started
     on_this_page: "1 · Get started"
     heading: Get started
-    body: Choose a way in, and set your institution up for a useful assessment.
+    body: Choose a way in, and consider how to set your institution up for a useful assessment.
     parts:
       - type: cards
         id: start
         style: learn
-        heading: This page is for you if…
+        heading: This page can be helpful for you if…
         items:
           - title: You want the full picture
             label: Start here
             details: Assess your institution overall
-            text: Compare the comprehensive assessments side by side and pick the one that fits your goals and your context.
+            text: Compare example assessments side by side and consider which may fit your goals and your context.
             link_text: See the assessments →
             link: "#assess-overall"
           - title: You have one area in mind
@@ -66,7 +66,7 @@ sections:
           - title: You are not sure where to start
             label: Coming soon
             details: Answer five quick questions
-            text: Get two or three good places to begin. It is optional, and nothing you enter is saved.
+            text: Get two or three suggested places to begin. It is optional, and it is designed so that nothing you enter is saved.
       - type: text
         id: principles
         style: note
@@ -78,24 +78,24 @@ sections:
           **More on the way.** The assessments linked to this page may be modified or updated as new insights or assessments become available.
       - type: text
         id: what-to-do-first
-        heading: Before you start
+        heading: Factors to consider before you start
         points:
-          - Start with what you want to improve for students and how you will measure success, including when you are improving operations behind the scenes.
-          - Involve colleagues across campus, with support from your leadership, and keep in mind that people in different roles may need different preparation.
-          - Check whether you can access reliable data securely and connect the systems you need.
-          - Finish with concrete next steps, whether you can begin a project now or need to address gaps first.
+          - Consider what you want to improve for students and how you might measure success, including when you are improving operations behind the scenes.
+          - Consider involving colleagues across campus, with support from your leadership, and keep in mind that people in different roles may need different preparation.
+          - Consider whether you can access reliable data securely and connect the systems you may need.
+          - Identify possible next steps, whether you can begin a project now or may need to address gaps first.
   - type: group
     id: choose-an-assessment
     on_this_page: "2 · Choose an assessment"
     heading: Choose an assessment
-    body: Compare tools that look across your whole institution, or take a closer look at one area or project.
+    body: Compare example assessments that look across your whole institution, or take a closer look at one area or project.
     parts:
       - type: cards
         id: assess-overall
         style: source
         columns: 3
         heading: Assess your institution overall
-        body: Comprehensive assessments look across strategy, governance, data, people and practice. When comparing options, consider how the developers tested their approach and how much time your team would need to complete it, and check the permissions before adapting any materials.
+        body: These example assessments look across strategy, governance, data, people and practice. When comparing options, consider how the developers tested their approach and how much time your team would need to complete it, and check the permissions before adapting any materials.
         button: Visit ↗
         parts:
           - type: license_key
@@ -117,25 +117,25 @@ sections:
             id: for-context
             style: context
             heading: Background reading before you assess
-            subheading: Research on AI readiness across HBCUs, and one university's statement of AI principles, to read alongside an assessment.
+            subheading: Example research on AI readiness across HBCUs, and one university's statement of AI principles, that could be helpful to read alongside an assessment.
             button: Visit ↗
       - type: cards
         id: choosing-a-platform
         style: source
         columns: 2
         heading: Examine a specific area or project
-        subheading: How the University of New Mexico evaluated AI platform vendors, shared for other institutions to adapt.
+        subheading: An example of how the University of New Mexico evaluated AI platform vendors, shared for other institutions to adapt.
         button: Download ↗
   - type: group
     id: learn-from-peers
     on_this_page: "3 · Learn from peers"
     heading: Learn from peers
-    body: See how other institutions got started, and share what's working at yours.
+    body: See examples of how other institutions got started, and share what's working at yours.
     parts:
       - type: case_studies
         id: case-studies
-        heading: Who has already done it?
-        subheading: Institutions in the AI Starter Kit Implementation Pilot are completing a readiness assessment this winter, and we will share what they learn here. In the meantime, see how one system office got started.
+        heading: Who has already used an assessment?
+        subheading: Institutions involved in a 2026 AI Starter Kit Implementation Pilot are performing a readiness assessment. Use cases in this section provide learnings from these pilots. See how one system office got started.
         open_label: Read the use case ↓
         close_label: Hide the use case ↑
         fallback:
@@ -150,7 +150,7 @@ sections:
             id: input-from-the-group
             label: Help us improve this page
             heading: Know an assessment we missed, or an institution that used one well?
-            body: Your suggestions shape the next update. If a colleague is working on AI strategy, send them this page too.
+            body: Your suggestions may help shape future updates. If a colleague is working on AI strategy, send them this page too.
             buttons:
               - label: Suggest an assessment
                 link: contact
